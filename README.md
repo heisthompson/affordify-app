@@ -12,7 +12,7 @@ user's monthly income, expenses, tax, and current savings.
 4. Enter the price of the item you want to buy
 5. Affordify tells you:
    - Whether you can afford it right now
-   - If not, how many months/weeks it will take to save enough
+   - If not, how many months it will take to save enough
 
 ## Features
 
