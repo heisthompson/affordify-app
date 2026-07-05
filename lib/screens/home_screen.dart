@@ -16,7 +16,7 @@ class _HomeScreenState extends State<HomeScreen> {
   final _costController = TextEditingController();
 
   @override
-  void dispose() {0
+  void dispose() {
     _incomeController.dispose();
     _savingsController.dispose();
     _itemController.dispose();
