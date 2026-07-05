@@ -1,3 +1,3 @@
-# flutter_application_2
+# affordify app 
 
 A new Flutter project.
